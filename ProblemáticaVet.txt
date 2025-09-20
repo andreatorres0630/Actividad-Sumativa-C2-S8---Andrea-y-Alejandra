@@ -1,0 +1,34 @@
+PROBLEMÁTICA VETERINARIA
+
+En muchas clínicas veterinarias, el manejo de la información de las mascotas y sus dueños todavía se hace de manera manual, 
+ya sea en cuadernos o papeles que con el tiempo se pueden perder o deteriorar. Esto provoca que, cuando un dueño lleva a su mascota
+a consulta, a veces sea difícil encontrar rápidamente su historial o incluso se cometan errores al anotar los datos.
+
+Por ejemplo, un dueño puede necesitar saber cuándo le toca la próxima vacuna a su mascota, pero si la información no está bien organizada, 
+el veterinario tarda más en encontrarla o corre el riesgo de que esos datos ya no estén disponibles. Además, al no contar con una herramienta 
+tecnológica, el proceso de registro es más lento, poco práctico y genera una atención menos eficiente.
+
+Este problema afecta a la clínica en su organización y también a los clientes, que esperan un servicio ágil y confiable para el cuidado 
+de sus mascotas, a quienes consideran parte importante de su familia.
+
+
+Solución aplicada:
+Para responder a esta necesidad, se propone el desarrollo de una aplicación con interfaz gráfica de gestión veterinaria. 
+Esta herramienta busca ofrecer un espacio digital sencillo y accesible, donde se puedan registrar y consultar fácilmente 
+los datos de cada mascota y de su dueño.
+
+
+La aplicación permitirá:
+- Guardar la información de manera estructurada.
+- Validar que no falten datos importantes al momento de registrar una mascota.
+- Mostrar los registros en una tabla clara y organizada.
+- Reducir el tiempo de atención y evitar errores manuales.
+- Mejorar la experiencia tanto para el veterinario como para el cliente, brindando 
+  una atención más rápida, ordenada y profesional.
+
+De esta forma, la aplicación no solo ayuda a la clínica a gestionar mejor a sus pacientes, sino que también refuerza la confianza de los dueños al sentir 
+que el cuidado de sus mascotas está respaldado por un sistema moderno y confiable.
+
+
+DATO IMPORTANTE: Este programa no guarda permanentemente los datos registrados, ya que para esto se necesita 
+una base de datos conectada.
